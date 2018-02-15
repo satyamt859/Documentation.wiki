@@ -1,0 +1,38 @@
+ASP.NET CORE 2.0 TRAINING OUTLINE
+Expand All | Collapse All | Printer-Friendly
+
+ Introduction
+
+ Hello World
+
+ ASP.NET Core Application Architecture
+
+ Application Configuration
+
+ Request Routing
+
+ Models
+
+ Controllers
+
+ Views
+
+ HTML Forms
+
+ Application State
+
+ Data Validation
+
+ Authentication
+
+ Error Handling
+
+ Logging
+
+ Testing
+
+ Web APIs
+
+ Deployment
+
+ Conclusion{{{}}}
