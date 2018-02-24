@@ -1,5 +1,4 @@
 
-# Introduction
 
 Microsoft just announced the next version of its open source software development framework, .NET Core. The new version, i.e., .NET Core 2.0 is much improved and mature version compare to its predecessor, 1.0.
 .NET Core is Microsoft’s open source, cross platform framework to build Web and mobile apps. Microsoft just released the new and improved version of .NET Core. The new version is .NET Core 2.0. Not only .NET Core 2.0 is faster than its predecessor 1.x, it also brings several new features.
