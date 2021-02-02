@@ -3,4 +3,9 @@
 * Changes into one service should not affect other services.
 
 ### SOAP
-Simple Object Access Protocol
+* Simple Object Access Protocol
+* Supports both stateless and state full implementation.
+* Uses WSDL for communication between client & services
+* .NET webservices and WCF based SOAP.
+
+### ** REST(Representational State Transfer)**
